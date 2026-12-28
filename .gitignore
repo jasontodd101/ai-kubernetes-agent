@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+.next/
+*.tsbuildinfo
+*.pem
+*.key
+kubeconfig
+kubeconfig.*
+.kube/
+.DS_Store
